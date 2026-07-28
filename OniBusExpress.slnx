@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OniBusExpress.Tests/OniBusExpress.Tests.csproj" />
+  <Project Path="OniBusExpress/OniBusExpress.csproj" />
+</Solution>

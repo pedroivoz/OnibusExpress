@@ -1,0 +1,6 @@
+@OniBusExpress_HostAddress = http://localhost:5062
+
+GET {{OniBusExpress_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
